@@ -1,0 +1,22 @@
+{
+    "name": "dev1lroot/parametriq",
+    "description": "Multifunctional IO Interface and Validator",
+    "type": "library",
+    "license": "Apache-2.0",
+    "autoload": {
+        "psr-4": {
+            "Parametriq\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    },
+    "authors": [
+        {
+            "name": "David von Eichendorf",
+            "email": "admin@dev1lroot.com",
+            "homepage": "https://dev1lroot.com",
+            "role": "Lead Developer"
+        }
+    ]
+}
